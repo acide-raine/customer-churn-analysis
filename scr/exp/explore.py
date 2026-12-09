@@ -4,7 +4,7 @@ import numpy as np
 from scipy.stats.contingency import association
 from scipy.stats import pointbiserialr
 
-from scr.confiq import TRAIN_DF, TARGET_COLUM
+from scr.config import TRAIN_DF, TARGET_COLUM
 
 def convert_totalspent_to_num(df: pd.DataFrame, col) -> pd.DataFrame:
     df = df.copy()

@@ -3,10 +3,10 @@ import seaborn as sns
 import pandas as pd
 
 from scr.exp.explore import explorer, convert_totalspent_to_num
-from scr import confiq
+from scr import config
 
-DF = convert_totalspent_to_num(confiq.TRAIN_DF, "TotalSpent")
-result = explorer(DF, confiq.TARGET_COLUM)
+DF = convert_totalspent_to_num(config.TRAIN_DF, "TotalSpent")
+result = explorer(DF, config.TARGET_COLUM)
 
 def distributions(df, col):
     plt.figure(figsize=(10, 5))
