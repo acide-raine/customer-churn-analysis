@@ -15,3 +15,4 @@ venv/
 plan.md
 .ipynb_checkpoints/
 .DS_Store
+.idea/
