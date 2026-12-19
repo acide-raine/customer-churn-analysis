@@ -1,2 +1,7 @@
 __pycache__/
 *.py[cod]
+
+scr/catboost_info/.
+CHURN_DATA
+
+plan.md
