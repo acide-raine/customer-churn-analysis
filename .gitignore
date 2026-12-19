@@ -16,3 +16,4 @@ plan.md
 .ipynb_checkpoints/
 .DS_Store
 .idea/
+catboost_info/
